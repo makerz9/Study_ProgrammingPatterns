@@ -1,0 +1,50 @@
+name: 작업 기록
+description: 작업 내역을 기록합니다
+title: "[작업] "
+labels: ["작업"]
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: 요약
+      placeholder: 예) 브랜치 Merge 충돌 해결
+    validations:
+      required: true
+
+  - type: textarea
+    id: task-detail
+    attributes:
+      label: 작업내역
+      placeholder: |
+        - 한 일 1
+        - 한 일 2
+    validations:
+      required: true
+
+  - type: input
+    id: elapsed
+    attributes:
+      label: 경과시간
+      placeholder: 예) 2시간 30분
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 막힌 점 / 해결 방법
+      placeholder: |
+        - 문제: Push 시 403 에러
+        - 원인: origin이 원본 저장소 주소
+        - 해결: 내 저장소로 Fork 후 origin 변경
+    validations:
+      required: false
+
+  - type: textarea
+    id: next
+    attributes:
+      label: 다음 할 일
+      placeholder: |
+        - 점프 구현 시작
+    validations:
+      required: false
