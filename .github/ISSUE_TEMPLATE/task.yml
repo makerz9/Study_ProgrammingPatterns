@@ -1,7 +1,7 @@
 name: 작업 기록
 description: 작업 내역을 기록합니다
-title: "[작업] "
-labels: ["작업"]
+title: "[공부] "
+labels: ["공부"]
 body:
   - type: input
     id: summary
